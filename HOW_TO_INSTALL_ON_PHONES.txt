@@ -1,0 +1,43 @@
+﻿===================================================================
+📱 SNAPCHEF - HOW TO INSTALL ON ANY PHONE (ANDROID & iPHONE)
+Created by Hiya Batavia & Dwij Popat 🍳✨
+100% Pure Vegetarian
+===================================================================
+
+SnapChef can be installed and enjoyed by EVERYONE on ANY phone!
+Here are the files and instructions for both Android and iPhone:
+
+-------------------------------------------------------------------
+🤖 FOR ANDROID USERS:
+-------------------------------------------------------------------
+File: SnapChef_Android.apk
+
+Method 1 (Direct APK Install):
+1. Send or copy 'SnapChef_Android.apk' to your Android phone (via WhatsApp, Google Drive, or Bluetooth).
+2. Tap on 'SnapChef_Android.apk' on your phone.
+3. If Android asks, tap 'Allow from this source' and then tap 'Install'.
+4. SnapChef will appear right on your home screen with its custom icon!
+
+Method 2 (1-Tap from Chrome):
+Open the GitHub Pages link in Google Chrome, tap the 3 dots menu -> 'Install App' or 'Add to Home Screen'.
+
+-------------------------------------------------------------------
+🍎 FOR iPHONE & iPAD USERS:
+-------------------------------------------------------------------
+Files:
+- SnapChef_iOS_Profile.mobileconfig (1-Tap Instant Install!)
+- SnapChef_iOS.ipa (For sideloading tools like AltStore or TestFlight)
+
+Method 1 (Instant 1-Tap Safari - Recommended for all iPhones!):
+1. Send 'SnapChef_iOS_Profile.mobileconfig' to the iPhone (AirDrop, Email, or Google Drive) or open in Safari.
+2. Tap 'Allow' when it says 'Profile Downloaded'.
+3. Open Settings -> Tap 'Profile Downloaded' at the top -> Tap 'Install'.
+4. SnapChef will instantly appear on your iPhone home screen!
+
+Method 2 (Safari Share Button):
+1. Open the SnapChef web link in Safari on any iPhone.
+2. Tap the 'Share' icon (the square with an arrow pointing up at the bottom).
+3. Scroll down and tap 'Add to Home Screen'.
+4. Tap 'Add' -> SnapChef is now an app on your iPhone!
+
+===================================================================

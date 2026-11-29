@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SnapChef - Smart Kitchen & Recipe Camera by Hiya Batavia & Dwij Popat</title>
+  <link rel="icon" type="image/png" href="app_icon.png?v=3" />
+  <link rel="stylesheet" href="style.css?v=3" />
+  <link rel="manifest" href="manifest.json" />
+  <!-- Google Fonts: Poppins & Fredoka for friendly pastel aesthetic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Top App Navigation Bar -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand" id="brand-home-btn" title="Go to SnapChef Home">
+        <img src="app_icon.png" alt="SnapChef Logo" class="brand-logo" />
+        <div class="brand-text">
+          <h1 class="brand-title">SnapChef</h1>
+          <span class="brand-subtitle">by Hiya Batavia &amp; Dwij Popat 🍳✨</span>
+        </div>
+      </div>
+
+      <nav class="nav-menu">
+        <button class="nav-btn active" data-target="home-view">🏠 Home</button>
+        <button class="nav-btn" data-target="nutriscan-view">🥗 NutriSearch</button>
+        <button class="nav-btn" data-target="fridge-view">🧊 Smart Fridge</button>
+        <button class="nav-btn" data-target="swap-view">🥑 Healthy Swap</button>
+        <button class="nav-btn" data-target="voice-view">🗣️ Voice Chef</button>
+      </nav>
+
+      <div class="header-actions">
+        <button id="sound-toggle-btn" class="icon-pill-btn" title="Toggle Kitchen Audio Effects">
+          🔊 Sound: ON
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main App Container -->
+  <main class="main-container">
+
+    <!-- ======================================================== -->
+    <!-- VIEW 1: HOME / DASHBOARD (All 5 Options at a glance)     -->
+    <!-- ======================================================== -->
+    <section id="home-view" class="app-view active">
+      <div class="hero-card">
+        <div class="hero-content">
+          <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px;">
+            <span class="badge-pill">✨ The Smart AI Kitchen Camera</span>
+            <span class="badge-pill" style="background:#DCFCE7; color:#15803D;">🌱 100% Pure Vegetarian</span>
+          </div>
+          <h2 class="hero-title">Welcome to SnapChef! 👩‍🍳👨‍🍳</h2>
+          <p class="hero-desc">
+            Created by <b>Hiya Batavia &amp; Dwij Popat</b>. 100% Pure Vegetarian! Instant nutrition search, fresh customizable fridge pantry with dessert &amp; main course recipes, healthy snack swaps, and hands-free voice-assisted cooking!
+          </p>
+          <div class="hero-stats">
+            <div class="stat-bubble"><span class="stat-emoji">🥗</span> <span>NutriSearch</span></div>
+            <div class="stat-bubble"><span class="stat-emoji">🧊</span> <span>Smart Pantry</span></div>
+            <div class="stat-bubble"><span class="stat-emoji">🗣️</span> <span>Voice Assisted</span></div>
+          </div>
+        </div>
+        <div class="hero-badge-art">
+          <img src="app_icon.png" alt="SnapChef Mascot" class="floating-mascot" />
+        </div>
+      </div>
+
+      <h3 class="section-title">Explore SnapChef Features</h3>
+
+      <div class="features-grid">
+        <!-- Card 1: NutriSearch -->
+        <div class="feature-card pastel-green-card" data-target="nutriscan-view">
+          <div class="card-icon-bubble">🥗</div>
+          <span class="card-tag">Feature 1</span>
+          <h4>NutriSearch AI</h4>
+          <p>Type any food or fruit to reveal verified calories, vitamins, macros, and our 5-star health rating.</p>
+          <div class="card-footer-cta">Search Nutrition &rarr;</div>
+        </div>
+
+        <!-- Card 2: Smart Fridge & Recipe -->
+        <div class="feature-card pastel-blue-card" data-target="fridge-view">
+          <div class="card-icon-bubble">🧊</div>
+          <span class="card-tag">Feature 2</span>
+          <h4>Smart Fridge &amp; Recipes</h4>
+          <p>Fresh empty pantry to start! Add items, tap to cross out, and cook custom meals or sweet desserts.</p>
+          <div class="card-footer-cta">Open Fridge &rarr;</div>
+        </div>
+
+        <!-- Card 3: Healthy Swap -->
+        <div class="feature-card pastel-yellow-card" data-target="swap-view">
+          <div class="card-icon-bubble">🥑</div>
+          <span class="card-tag">Feature 3</span>
+          <h4>Smart Healthy Swap</h4>
+          <p>Pick high-calorie snacks or cravings to get 3 delicious, guilt-free healthy alternatives.</p>
+          <div class="card-footer-cta">Find Swaps &rarr;</div>
+        </div>
+
+        <!-- Card 4: Voice Chef -->
+        <div class="feature-card pastel-peach-card" data-target="voice-view">
+          <div class="card-icon-bubble">🗣️</div>
+          <span class="card-tag">Feature 4</span>
+          <h4>Hands-Free Voice Chef</h4>
+          <p>Dirty hands while cooking? Steps are read aloud, timers alert you, and control hands-free with Spacebar.</p>
+          <div class="card-footer-cta">Launch Voice Chef &rarr;</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- VIEW 2: NUTRISEARCH (Search-Based Nutrition Finder)      -->
+    <!-- ======================================================== -->
+    <section id="nutriscan-view" class="app-view">
+      <div class="view-header">
+        <button class="back-to-home-btn">&larr; Back to Home</button>
+        <h2>🥗 NutriSearch: Instant Food Nutrition Finder</h2>
+        <p>Type any food, fruit, vegetable, or ingredient to instantly view its verified calories, vitamins, and nutrients!</p>
+      </div>
+
+      <div class="two-column-layout">
+        <!-- Left: Search Box & Quick Picks -->
+        <div class="panel-box pastel-card">
+          <h3>🔍 Search Any Food or Ingredient</h3>
+          <p class="helper-hint">Simply type what you want to check—results update instantly!</p>
+          
+          <div class="add-ingredient-bar" style="margin-bottom: 14px;">
+            <input type="text" id="nutriscan-search-input" placeholder="Type food name (e.g. Guava, Chocolate Compound, Atta, Orange, Paneer, Rice)..." style="font-size: 1rem; padding: 12px 18px;" autofocus />
+            <button class="btn btn-accent" id="btn-nutri-search-go">🔍 Search</button>
+          </div>
+
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; background: #F8FAFC; padding: 8px 14px; border-radius: 12px; border: 1px solid #E2E8F0;">
+            <span style="font-size:0.85rem; font-weight:700; color:#475569;">🌐 Language:</span>
+            <select id="language-select" style="padding: 6px 12px; border-radius: 20px; border: 1.5px solid #CBD5E1; font-family: inherit; font-size: 0.85rem; font-weight: 600; outline: none; background: #fff; cursor: pointer;">
+              <option value="en">English (US/UK)</option>
+              <option value="hi">हिंदी (Hindi)</option>
+              <option value="gu">ગુજરાતી (Gujarati)</option>
+              <option value="es">Español (Spanish)</option>
+              <option value="fr">Français (French)</option>
+            </select>
+          </div>
+
+          <!-- Quick Category Taps -->
+          <div class="quick-samples-bar">
+            <span style="font-size:0.9rem; font-weight:700; color:#1E293B; display:block; margin-bottom:10px;">⚡ Popular Quick Picks:</span>
+            <div class="sample-pills">
+              <button class="sample-pill" data-food="guava">🍐 Fresh Guava (Amrood)</button>
+              <button class="sample-pill" data-food="chocolate_compound">🍫 Chocolate Compound</button>
+              <button class="sample-pill" data-food="orange">🍊 Fresh Orange</button>
+              <button class="sample-pill" data-food="flour">🌾 Whole Wheat Flour (Atta)</button>
+              <button class="sample-pill" data-food="choco_chips">🍪 Choco Chips</button>
+              <button class="sample-pill" data-food="apple">🍎 Crisp Apple</button>
+              <button class="sample-pill" data-food="banana">🍌 Ripe Banana</button>
+              <button class="sample-pill" data-food="paneer_curry">🧀 Paneer Tikka</button>
+              <button class="sample-pill" data-food="margherita_pizza">🍕 Veg Pizza</button>
+              <button class="sample-pill" data-food="garden_salad">🥗 Greek Salad</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Nutrition Breakdown Results -->
+        <div class="panel-box pastel-card" id="nutrition-results-panel">
+          <div class="results-header">
+            <div>
+              <span class="badge-pill" id="res-category-tag">Healthy Breakfast</span>
+              <h3 id="res-dish-name">Avocado Sourdough Toast</h3>
+            </div>
+            <div class="health-stars" id="res-stars-wrapper" title="Health Score">
+              ⭐⭐⭐⭐⭐
+            </div>
+          </div>
+
+          <!-- Calorie Gauge -->
+          <div class="calorie-summary-box">
+            <div class="calorie-ring-box">
+              <span class="calorie-number" id="res-calories">285</span>
+              <span class="calorie-unit">kcal</span>
+            </div>
+            <div class="calorie-verdict">
+              <h4 id="res-verdict-title">Nutrient Rich &amp; Energizing!</h4>
+              <p id="res-verdict-desc">High in monounsaturated fats, dietary fiber, and essential minerals for long-lasting focus.</p>
+            </div>
+          </div>
+
+          <!-- Macro bars -->
+          <div class="macros-grid">
+            <div class="macro-item">
+              <div class="macro-label">
+                <span>🍗 Protein</span>
+                <b id="res-protein">9g</b>
+              </div>
+              <div class="progress-track"><div class="progress-fill fill-blue" id="bar-protein" style="width: 35%;"></div></div>
+            </div>
+            <div class="macro-item">
+              <div class="macro-label">
+                <span>🌾 Total Carbs</span>
+                <b id="res-carbs">32g</b>
+              </div>
+              <div class="progress-track"><div class="progress-fill fill-yellow" id="bar-carbs" style="width: 50%;"></div></div>
+            </div>
+            <div class="macro-item">
+              <div class="macro-label">
+                <span>🥑 Healthy Fats</span>
+                <b id="res-fat">14g</b>
+              </div>
+              <div class="progress-track"><div class="progress-fill fill-green" id="bar-fat" style="width: 45%;"></div></div>
+            </div>
+            <div class="macro-item">
+              <div class="macro-label">
+                <span>🥗 Dietary Fiber</span>
+                <b id="res-fiber">8g</b>
+              </div>
+              <div class="progress-track"><div class="progress-fill fill-pink" id="bar-fiber" style="width: 60%;"></div></div>
+            </div>
+          </div>
+
+          <!-- Vitamins & Minerals badges -->
+          <h4 class="subheading">Key Vitamins &amp; Superpowers</h4>
+          <div class="vitamins-badges" id="res-vitamins-container">
+            <span class="vitamin-tag">Vitamin E (40%)</span>
+            <span class="vitamin-tag">Potassium (15%)</span>
+            <span class="vitamin-tag">Folate (25%)</span>
+            <span class="vitamin-tag">Omega-3</span>
+          </div>
+
+          <div class="panel-action-row">
+            <button class="btn btn-outline" id="btn-save-food-log">💾 Save to Food Diary</button>
+            <button class="btn btn-accent" id="btn-read-nutrition">🗣️ Speak Nutrition</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- VIEW 3: SMART FRIDGE & RECIPES (Option 2)                -->
+    <!-- ======================================================== -->
+    <section id="fridge-view" class="app-view">
+      <div class="view-header">
+        <button class="back-to-home-btn">&larr; Back to Home</button>
+        <h2>🧊 Smart Fridge, Pantry &amp; Magic Recipes</h2>
+        <p>Keep track of ingredients in your fridge/cabinet, cross out what you use, and generate delicious custom dishes!</p>
+      </div>
+
+      <div class="two-column-layout">
+        <!-- Left: Inventory List -->
+        <div class="panel-box pastel-card">
+          <div class="inventory-top-bar">
+            <h3>My Fridge &amp; Cabinet Inventory</h3>
+            <span class="counter-badge" id="inventory-count-badge">12 Items</span>
+          </div>
+          <p class="helper-hint">💡 <b>Tip:</b> Tap any ingredient to <b>cross it out</b> when used. Tap again to restore!</p>
+
+          <!-- Add Ingredient Form (Text or Photo) -->
+          <div class="add-ingredient-bar">
+            <input type="text" id="new-item-input" placeholder="Type ingredient (e.g. Bell Pepper, Paneer, Pasta)..." />
+            <button class="btn btn-sm btn-accent" id="btn-add-item-text">➕ Add</button>
+            <label class="btn btn-sm btn-secondary" for="ingredient-file-input" title="Add ingredient by photo">
+              📷 Photo
+            </label>
+            <input type="file" id="ingredient-file-input" accept="image/*" style="display:none;" />
+          </div>
+
+          <!-- Inventory Chips Container -->
+          <div class="inventory-chips-grid" id="inventory-chips-container">
+            <!-- Dynamically populated -->
+          </div>
+
+          <div class="inventory-bulk-actions">
+            <button class="btn btn-sm btn-outline" id="btn-reset-pantry">🔄 Reset Default Pantry</button>
+            <button class="btn btn-sm btn-outline" id="btn-uncross-all">✨ Uncross All</button>
+          </div>
+        </div>
+
+        <!-- Right: Recipe Generator Controls & Generated Recipe Card -->
+        <div class="panel-box pastel-card">
+          <h3>🪄 Magic Recipe Generator</h3>
+          <p class="helper-hint">Generates step-by-step recipes using only what's currently in your fridge!</p>
+
+          <div class="recipe-filter-group">
+            <label class="filter-title">1. Select Meal Type:</label>
+            <div class="pill-selector" id="meal-type-selector">
+              <button class="filter-pill active" data-meal="Breakfast">🥞 Breakfast</button>
+              <button class="filter-pill" data-meal="Lunch">🥗 Lunch</button>
+              <button class="filter-pill" data-meal="Dinner">🍲 Dinner</button>
+              <button class="filter-pill" data-meal="Snack">🥪 Quick Snack</button>
+              <button class="filter-pill" data-meal="Dessert">🍰 Dessert &amp; Sweet Treats</button>
+            </div>
+          </div>
+
+          <div class="recipe-filter-group">
+            <label class="filter-title">2. Select Flavor Touch:</label>
+            <div class="pill-selector" id="flavor-touch-selector">
+              <button class="filter-pill active" data-flavor="Indian">🍛 Indian Spices</button>
+              <button class="filter-pill" data-flavor="Italian">🍝 Italian Touch</button>
+              <button class="filter-pill" data-flavor="Dessert">🍫 Dessert &amp; Bakery</button>
+              <button class="filter-pill" data-flavor="Mexican">🌮 Mexican Fiesta</button>
+              <button class="filter-pill" data-flavor="Asian">🍜 Asian Stir-Fry</button>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-block btn-cook-magic" id="btn-generate-recipe">
+            ✨ Cook Magic Recipe from My Fridge!
+          </button>
+
+          <!-- Generated Recipe Output Box -->
+          <div class="recipe-card-result" id="generated-recipe-card">
+            <div class="recipe-meta-row">
+              <span class="badge-pill" id="recipe-flavor-badge">🍛 Indian Spices</span>
+              <span class="meta-time" id="recipe-time">⏱️ 20 mins</span>
+              <span class="meta-difficulty" id="recipe-diff">⭐ Easy</span>
+            </div>
+            <h3 id="recipe-title">Golden Spiced Masala Scramble &amp; Toast</h3>
+            <p id="recipe-desc">A fragrant, flavorful scramble infused with turmeric, onions, fresh tomatoes, and warm spices.</p>
+
+            <h4 class="subheading">Ingredients from your Fridge:</h4>
+            <ul class="recipe-ingredients-list" id="recipe-ingredients-list">
+              <!-- Dynamically populated -->
+            </ul>
+
+            <h4 class="subheading">Step-by-Step Cooking Guide:</h4>
+            <ol class="recipe-steps-list" id="recipe-steps-list">
+              <!-- Dynamically populated -->
+            </ol>
+
+            <div class="recipe-card-actions">
+              <button class="btn btn-accent" id="btn-send-to-voice-chef">
+                🗣️ Send to Voice Chef (Read Aloud)
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ======================================================== -->
+    <!-- VIEW 5: HEALTHY SWAP (Option 4)                          -->
+    <!-- ======================================================== -->
+    <section id="swap-view" class="app-view">
+      <div class="view-header">
+        <button class="back-to-home-btn">&larr; Back to Home</button>
+        <h2>🥑 Smart Healthy Swap: Guilt-Free Makeover</h2>
+        <p>Snap or pick any craving or heavy ingredient, and discover 3 tasty, nutrient-packed swaps!</p>
+      </div>
+
+      <div class="two-column-layout">
+        <!-- Left: Pick or Snap Temptation -->
+        <div class="panel-box pastel-card">
+          <h3>Select or Snap a Tempting Food</h3>
+          
+          <div class="swap-uploader">
+            <button class="btn btn-secondary btn-block" id="btn-swap-photo-upload">
+              📷 Snap / Upload Craving Photo
+            </button>
+            <input type="file" id="swap-file-input" accept="image/*" style="display:none;" />
+          </div>
+
+          <div class="temptation-list" id="temptation-list-container">
+            <!-- Dynamically populated items -->
+          </div>
+        </div>
+
+        <!-- Right: 3 Delicious Healthy Swaps -->
+        <div class="panel-box pastel-card" id="swap-results-box">
+          <div class="swap-header-card">
+            <div class="craving-icon" id="swap-craving-emoji">🍟</div>
+            <div>
+              <span class="badge-pill badge-red" id="swap-craving-tag">Heavy Temptation</span>
+              <h3 id="swap-craving-name">Deep-Fried Potato Chips</h3>
+              <p id="swap-craving-stats">~300 kcal • 18g Saturated Fats</p>
+            </div>
+          </div>
+
+          <h3 class="mt-4">✨ Top 3 Healthier &amp; Tastier Alternatives</h3>
+          <div class="swaps-cards-grid" id="swaps-cards-container">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- VIEW 6: VOICE CHEF (Option 5)                            -->
+    <!-- ======================================================== -->
+    <section id="voice-view" class="app-view">
+      <div class="view-header">
+        <button class="back-to-home-btn">&larr; Back to Home</button>
+        <h2>🗣️ Hands-Free Voice Chef: Dirty Hands Mode</h2>
+        <p>Hands covered in dough, batter, or spices? SnapChef reads the steps out loud and keeps your timers running!</p>
+      </div>
+
+      <div class="voice-chef-board pastel-card">
+        <div class="voice-hero-row">
+          <div class="voice-active-recipe">
+            <span class="badge-pill" id="voice-recipe-badge">Active Recipe</span>
+            <h3 id="voice-recipe-title">Golden Spiced Masala Scramble</h3>
+            <p id="voice-recipe-step-indicator">Step 1 of 4</p>
+          </div>
+
+          <!-- Built-in Kitchen Timer Box -->
+          <div class="voice-timer-card">
+            <span class="timer-label">⏱️ Kitchen Timer</span>
+            <div class="timer-display" id="timer-display">05:00</div>
+            <div class="timer-controls">
+              <button class="btn btn-sm btn-primary" id="btn-timer-start">▶️ Start</button>
+              <button class="btn btn-sm btn-secondary" id="btn-timer-reset">🔄 Reset</button>
+              <button class="btn btn-sm btn-outline" id="btn-timer-add">+1 Min</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Big Focus Step Card for easy viewing from across kitchen counter -->
+        <div class="big-step-display" id="big-step-card">
+          <div class="step-number-tag" id="big-step-num">STEP 1</div>
+          <p class="step-text" id="big-step-instruction">
+            Heat 1 tablespoon of olive oil or butter in a pan over medium heat. Add chopped onions and garlic; sauté until aromatic and translucent.
+          </p>
+          <div class="voice-speech-wave" id="voice-wave-anim">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <!-- Voice & Reading Controls -->
+        <div class="voice-controls-bar">
+          <button class="btn btn-secondary btn-lg" id="btn-voice-prev">⏮️ Previous Step</button>
+          <button class="btn btn-accent btn-lg pulse-btn" id="btn-voice-read">🔊 Read Step Aloud</button>
+          <button class="btn btn-secondary btn-lg" id="btn-voice-next">⏭️ Next Step</button>
+        </div>
+
+        <div class="voice-options-row">
+          <div class="speed-control">
+            <label>Voice Speed:</label>
+            <select id="voice-speed-select">
+              <option value="0.9">0.9x Relaxed</option>
+              <option value="1.0" selected>1.0x Normal</option>
+              <option value="1.2">1.2x Chef Rush</option>
+            </select>
+          </div>
+
+          <div class="voice-tips">
+            💡 <i>Press Spacebar or right arrow on keyboard to jump to the next step hands-free!</i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Notification Toast -->
+  <div id="app-toast" class="toast"></div>
+
+  <!-- App Script with cache-buster -->
+  <script src="app.js?v=20261129d"></script>
+</body>
+</html>

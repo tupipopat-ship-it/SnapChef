@@ -4,7 +4,7 @@
 
 # 🍳 SnapChef
 ### Intelligent Pure Vegetarian Culinary Co-Pilot
-**Created by Hiya Batavia & Dwij Popat** ✨
+**Created by Hiya Batavia &amp; Dwij Popat** ✨
 
 [![Platform](https://img.shields.io/badge/Platform-Web%20%7C%20Android%20%7C%20iOS-0284c7?style=for-the-badge)](https://github.com)
 [![Dietary Standard](https://img.shields.io/badge/Diet-100%25%20Pure%20Vegetarian-16a34a?style=for-the-badge)]()
@@ -93,8 +93,8 @@ snapchef/
 
 ## 👥 Authors & Attribution
 
-* **Creator:** Hiya Batavia
-* **Creator:** Dwij Popat
+* **Co-Creator:** Hiya Batavia
+* **Co-Creator:** Dwij Popat
 * **Project Name:** SnapChef 🍳✨
 * **Dietary Standard:** 100% Pure Vegetarian 🌱
 * **Visual Palette:** Pastel Sky Blue, Mint Green & Butter Yellow
